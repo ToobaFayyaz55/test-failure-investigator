@@ -1,0 +1,24 @@
+{
+  "verdict": {
+    "cause": "test_bug",
+    "knownBug": null,
+    "confidence": "high",
+    "summary": "The test expects a hardcoded price ('14.15') for the product opened from the catalog, but the actual product price fetched from the API and displayed is '12.01'. Per shop rules, prices are test data and can change when data is reset, making this a test bug with a hardcoded outdated expected value.",
+    "quotes": [
+      "Prices and product names are test data. They can change when the data is reset."
+    ],
+    "nextStep": "Update the expected price in the test from '14.15' to '12.01'.",
+    "bugReport": null
+  },
+  "verified": true,
+  "steps": [
+    "read_source: 50, 70, tests/ui/catalog.spec.ts",
+    "read_request: 8",
+    "submit_verdict (rejected)",
+    "submit_verdict"
+  ],
+  "modelCalls": 4,
+  "inputTokens": 12151,
+  "outputTokens": 410,
+  "seconds": 26
+}

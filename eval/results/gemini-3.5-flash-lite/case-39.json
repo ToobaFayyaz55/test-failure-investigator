@@ -1,0 +1,24 @@
+{
+  "verdict": {
+    "cause": "product_bug",
+    "knownBug": "BUG-05",
+    "confidence": "high",
+    "summary": "The shop incorrectly allows regular customers to list all users/customers (returning 200 instead of 403), which violates the shop rule that only administrators can list customers and customers should receive 403.",
+    "quotes": [
+      "Only an administrator can list customers or delete products. A customer gets 403."
+    ],
+    "nextStep": "Fix the shop so that customers cannot list users/customers and receive 403 instead.",
+    "bugReport": null
+  },
+  "verified": true,
+  "steps": [
+    "read_request: 4",
+    "read_source: 50, 1, tests/api/customers.api.spec.ts",
+    "search_known_bugs: customers",
+    "submit_verdict"
+  ],
+  "modelCalls": 4,
+  "inputTokens": 12059,
+  "outputTokens": 286,
+  "seconds": 33
+}

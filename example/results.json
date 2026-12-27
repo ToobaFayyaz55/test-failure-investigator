@@ -1,0 +1,522 @@
+{
+  "config": {
+    "argv": [
+      "/opt/node22/bin/node",
+      "/home/runner/work/toolshop/node_modules/.bin/playwright",
+      "test",
+      "--project=chromium",
+      "-g",
+      "cheapest first|15% off|wrong password|empties the cart|guest can buy|50 characters",
+      "--reporter=json"
+    ],
+    "configFile": "/home/runner/work/toolshop/playwright.config.ts",
+    "rootDir": "/home/runner/work/toolshop/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": true,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 3
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/home/runner/work/toolshop/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 3
+        },
+        "id": "api",
+        "name": "api",
+        "testDir": "/home/runner/work/toolshop/tests/api",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 45000
+      },
+      {
+        "outputDir": "/home/runner/work/toolshop/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 3
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "/home/runner/work/toolshop/tests/ui",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 45000
+      },
+      {
+        "outputDir": "/home/runner/work/toolshop/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 3
+        },
+        "id": "mobile",
+        "name": "mobile",
+        "testDir": "/home/runner/work/toolshop/tests/ui",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 45000
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "json"
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.63.0",
+    "workers": 3,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "ui/cart.spec.ts",
+      "file": "ui/cart.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Cart",
+          "file": "ui/cart.spec.ts",
+          "line": 5,
+          "column": 6,
+          "specs": [
+            {
+              "title": "removing the last product empties the cart",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3334,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-26T22:00:48.797Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "1981448f0b79506fb670-58fe1dce14d14bc406d6",
+              "file": "ui/cart.spec.ts",
+              "line": 52,
+              "column": 7
+            },
+            {
+              "title": "a product together with a rental gives 15% off",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 1,
+                      "status": "failed",
+                      "duration": 13143,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('cart-total')\nExpected: \u001b[32m\"$1\u001b[7m28.0\u001b[27m5\"\u001b[39m\nReceived: \u001b[31m\"$1\u001b[7m39.3\u001b[27m5\"\u001b[39m\nTimeout:  10000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" getByTestId('cart-total') with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('cart-total')\u001b[22m\n\u001b[2m    23 × locator resolved to <td data-test=\"cart-total\" class=\"col-md-2 text-end\" _ngcontent-ng-c2879330868=\"\">$139.35</td>\u001b[22m\n\u001b[2m       - unexpected value \"$139.35\"\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('cart-total')\nExpected: \u001b[32m\"$1\u001b[7m28.0\u001b[27m5\"\u001b[39m\nReceived: \u001b[31m\"$1\u001b[7m39.3\u001b[27m5\"\u001b[39m\nTimeout:  10000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" getByTestId('cart-total') with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('cart-total')\u001b[22m\n\u001b[2m    23 × locator resolved to <td data-test=\"cart-total\" class=\"col-md-2 text-end\" _ngcontent-ng-c2879330868=\"\">$139.35</td>\u001b[22m\n\u001b[2m       - unexpected value \"$139.35\"\u001b[22m\n\n    at /home/runner/work/toolshop/tests/ui/cart.spec.ts:74:38",
+                        "location": {
+                          "file": "/home/runner/work/toolshop/tests/ui/cart.spec.ts",
+                          "column": 38,
+                          "line": 74
+                        },
+                        "snippet": "  72 |     const subtotal = cents(product.price + rental.price);\n  73 |     await expect(page.getByTestId('cart-subtotal')).toHaveText(usd(subtotal));\n> 74 |     await expect(checkoutPage.total).toHaveText(usd(cents(subtotal * 0.85)));\n     |                                      ^\n  75 |   });\n  76 | });\n  77 |"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/home/runner/work/toolshop/tests/ui/cart.spec.ts",
+                            "column": 38,
+                            "line": 74
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('cart-total')\nExpected: \u001b[32m\"$1\u001b[7m28.0\u001b[27m5\"\u001b[39m\nReceived: \u001b[31m\"$1\u001b[7m39.3\u001b[27m5\"\u001b[39m\nTimeout:  10000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" getByTestId('cart-total') with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('cart-total')\u001b[22m\n\u001b[2m    23 × locator resolved to <td data-test=\"cart-total\" class=\"col-md-2 text-end\" _ngcontent-ng-c2879330868=\"\">$139.35</td>\u001b[22m\n\u001b[2m       - unexpected value \"$139.35\"\u001b[22m\n\n\n  72 |     const subtotal = cents(product.price + rental.price);\n  73 |     await expect(page.getByTestId('cart-subtotal')).toHaveText(usd(subtotal));\n> 74 |     await expect(checkoutPage.total).toHaveText(usd(cents(subtotal * 0.85)));\n     |                                      ^\n  75 |   });\n  76 | });\n  77 |\n    at /home/runner/work/toolshop/tests/ui/cart.spec.ts:74:38"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-26T22:00:48.884Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/home/runner/work/toolshop/test-results/cart-Cart-a-product-together-with-a-rental-gives-15-off-chromium/test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/home/runner/work/toolshop/test-results/cart-Cart-a-product-together-with-a-rental-gives-15-off-chromium/video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/home/runner/work/toolshop/test-results/cart-Cart-a-product-together-with-a-rental-gives-15-off-chromium/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/home/runner/work/toolshop/test-results/cart-Cart-a-product-together-with-a-rental-gives-15-off-chromium/trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/home/runner/work/toolshop/tests/ui/cart.spec.ts",
+                        "column": 38,
+                        "line": 74
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "1981448f0b79506fb670-e2006979f417656c190f",
+              "file": "ui/cart.spec.ts",
+              "line": 65,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "ui/catalog.spec.ts",
+      "file": "ui/catalog.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Product catalogue",
+          "file": "ui/catalog.spec.ts",
+          "line": 4,
+          "column": 6,
+          "specs": [
+            {
+              "title": "sort by price, cheapest first",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 2,
+                      "status": "failed",
+                      "duration": 3047,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 8\u001b[39m\n\u001b[31m+ Received  + 8\u001b[39m\n\n\u001b[2m  Array [\u001b[22m\n\u001b[32m-   46.5,\u001b[39m\n\u001b[32m-   48.41,\u001b[39m\n\u001b[32m-   58.48,\u001b[39m\n\u001b[32m-   61.16,\u001b[39m\n\u001b[32m-   66.54,\u001b[39m\n\u001b[32m-   73.59,\u001b[39m\n\u001b[32m-   80.19,\u001b[39m\n\u001b[32m-   86.71,\u001b[39m\n\u001b[2m    89.55,\u001b[22m\n\u001b[31m+   86.71,\u001b[39m\n\u001b[31m+   80.19,\u001b[39m\n\u001b[31m+   73.59,\u001b[39m\n\u001b[31m+   66.54,\u001b[39m\n\u001b[31m+   61.16,\u001b[39m\n\u001b[31m+   58.48,\u001b[39m\n\u001b[31m+   48.41,\u001b[39m\n\u001b[31m+   46.5,\u001b[39m\n\u001b[2m  ]\u001b[22m",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 8\u001b[39m\n\u001b[31m+ Received  + 8\u001b[39m\n\n\u001b[2m  Array [\u001b[22m\n\u001b[32m-   46.5,\u001b[39m\n\u001b[32m-   48.41,\u001b[39m\n\u001b[32m-   58.48,\u001b[39m\n\u001b[32m-   61.16,\u001b[39m\n\u001b[32m-   66.54,\u001b[39m\n\u001b[32m-   73.59,\u001b[39m\n\u001b[32m-   80.19,\u001b[39m\n\u001b[32m-   86.71,\u001b[39m\n\u001b[2m    89.55,\u001b[22m\n\u001b[31m+   86.71,\u001b[39m\n\u001b[31m+   80.19,\u001b[39m\n\u001b[31m+   73.59,\u001b[39m\n\u001b[31m+   66.54,\u001b[39m\n\u001b[31m+   61.16,\u001b[39m\n\u001b[31m+   58.48,\u001b[39m\n\u001b[31m+   48.41,\u001b[39m\n\u001b[31m+   46.5,\u001b[39m\n\u001b[2m  ]\u001b[22m\n    at /home/runner/work/toolshop/tests/ui/catalog.spec.ts:35:22",
+                        "location": {
+                          "file": "/home/runner/work/toolshop/tests/ui/catalog.spec.ts",
+                          "column": 22,
+                          "line": 35
+                        },
+                        "snippet": "  33 |\n  34 |       const prices = await catalogPage.priceValues();\n> 35 |       expect(prices).toEqual([...prices].sort((a, b) => (a - b) * direction));\n     |                      ^\n  36 |       expect(prices[0]).not.toBe(prices.at(-1));\n  37 |     });\n  38 |   }"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/home/runner/work/toolshop/tests/ui/catalog.spec.ts",
+                            "column": 22,
+                            "line": 35
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 8\u001b[39m\n\u001b[31m+ Received  + 8\u001b[39m\n\n\u001b[2m  Array [\u001b[22m\n\u001b[32m-   46.5,\u001b[39m\n\u001b[32m-   48.41,\u001b[39m\n\u001b[32m-   58.48,\u001b[39m\n\u001b[32m-   61.16,\u001b[39m\n\u001b[32m-   66.54,\u001b[39m\n\u001b[32m-   73.59,\u001b[39m\n\u001b[32m-   80.19,\u001b[39m\n\u001b[32m-   86.71,\u001b[39m\n\u001b[2m    89.55,\u001b[22m\n\u001b[31m+   86.71,\u001b[39m\n\u001b[31m+   80.19,\u001b[39m\n\u001b[31m+   73.59,\u001b[39m\n\u001b[31m+   66.54,\u001b[39m\n\u001b[31m+   61.16,\u001b[39m\n\u001b[31m+   58.48,\u001b[39m\n\u001b[31m+   48.41,\u001b[39m\n\u001b[31m+   46.5,\u001b[39m\n\u001b[2m  ]\u001b[22m\n\n  33 |\n  34 |       const prices = await catalogPage.priceValues();\n> 35 |       expect(prices).toEqual([...prices].sort((a, b) => (a - b) * direction));\n     |                      ^\n  36 |       expect(prices[0]).not.toBe(prices.at(-1));\n  37 |     });\n  38 |   }\n    at /home/runner/work/toolshop/tests/ui/catalog.spec.ts:35:22"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-26T22:00:48.817Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/home/runner/work/toolshop/test-results/catalog-Product-catalogue-sort-by-price-cheapest-first-chromium/test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/home/runner/work/toolshop/test-results/catalog-Product-catalogue-sort-by-price-cheapest-first-chromium/video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/home/runner/work/toolshop/test-results/catalog-Product-catalogue-sort-by-price-cheapest-first-chromium/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/home/runner/work/toolshop/test-results/catalog-Product-catalogue-sort-by-price-cheapest-first-chromium/trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/home/runner/work/toolshop/tests/ui/catalog.spec.ts",
+                        "column": 22,
+                        "line": 35
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "30aa42b97d8966d0c2dc-7f99bf29c82e5a3c11f0",
+              "file": "ui/catalog.spec.ts",
+              "line": 31,
+              "column": 9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "ui/checkout.spec.ts",
+      "file": "ui/checkout.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Checkout",
+          "file": "ui/checkout.spec.ts",
+          "line": 7,
+          "column": 6,
+          "specs": [
+            {
+              "title": "a guest can buy without an account",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4015,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-26T22:00:52.520Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "25ab1bfc84c57e3e3a45-14ed473e31eb1bf17791",
+              "file": "ui/checkout.spec.ts",
+              "line": 30,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "ui/contact.spec.ts",
+      "file": "ui/contact.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Contact form",
+          "file": "ui/contact.spec.ts",
+          "line": 12,
+          "column": 6,
+          "specs": [
+            {
+              "title": "a message of 50 characters is accepted",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 2,
+                      "status": "passed",
+                      "duration": 2041,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-26T22:00:53.277Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "c37ec27874a4649dbe8b-6031a769995082d5cdd8",
+              "file": "ui/contact.spec.ts",
+              "line": 33,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "ui/login.spec.ts",
+      "file": "ui/login.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Login",
+          "file": "ui/login.spec.ts",
+          "line": 3,
+          "column": 6,
+          "specs": [
+            {
+              "title": "a wrong password is refused",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 45000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 2,
+                      "status": "timedOut",
+                      "duration": 45718,
+                      "error": {
+                        "message": "\u001b[31mTest timeout of 45000ms exceeded.\u001b[39m",
+                        "stack": "\u001b[31mTest timeout of 45000ms exceeded.\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "message": "\u001b[31mTest timeout of 45000ms exceeded.\u001b[39m"
+                        },
+                        {
+                          "location": {
+                            "file": "/home/runner/work/toolshop/src/pages/login-page.ts",
+                            "column": 23,
+                            "line": 27
+                          },
+                          "message": "Error: locator.click: Test timeout of 45000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByTestId('login-button')\u001b[22m\n\n\n   at ../src/pages/login-page.ts:27\n\n  25 |     await this.email.fill(email);\n  26 |     await this.password.fill(password);\n> 27 |     await this.submit.click();\n     |                       ^\n  28 |   }\n  29 | }\n  30 |\n    at LoginPage.login (/home/runner/work/toolshop/src/pages/login-page.ts:27:23)\n    at /home/runner/work/toolshop/tests/ui/login.spec.ts:22:5"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-26T22:00:55.517Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/home/runner/work/toolshop/test-results/login-Login-a-wrong-password-is-refused-chromium/test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/home/runner/work/toolshop/test-results/login-Login-a-wrong-password-is-refused-chromium/video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/home/runner/work/toolshop/test-results/login-Login-a-wrong-password-is-refused-chromium/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/home/runner/work/toolshop/test-results/login-Login-a-wrong-password-is-refused-chromium/trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "41d3fd2474a19feb00a1-f68c666759d669009e8c",
+              "file": "ui/login.spec.ts",
+              "line": 20,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-26T22:00:48.157Z",
+    "duration": 53809.451,
+    "expected": 3,
+    "skipped": 0,
+    "unexpected": 3,
+    "flaky": 0
+  }
+}

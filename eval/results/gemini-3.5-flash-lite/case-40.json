@@ -1,0 +1,25 @@
+{
+  "verdict": {
+    "cause": "product_bug",
+    "knownBug": "BUG-22",
+    "confidence": "high",
+    "summary": "The test failed because the shop displays line prices as $00.00 in the cart/checkout page (a known product bug, BUG-22), whereas the test expects the correct calculated price.",
+    "quotes": [
+      "BUG-22: Line totals in the cart always show $00.00"
+    ],
+    "nextStep": "Fix the bug in the shop implementation where line prices are rendered as $00.00.",
+    "bugReport": null
+  },
+  "verified": true,
+  "steps": [
+    "read_request: 12",
+    "read_request: 13",
+    "search_known_bugs: line-price $00.00",
+    "submit_verdict (rejected)",
+    "submit_verdict"
+  ],
+  "modelCalls": 5,
+  "inputTokens": 19652,
+  "outputTokens": 511,
+  "seconds": 38
+}

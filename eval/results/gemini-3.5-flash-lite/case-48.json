@@ -1,0 +1,21 @@
+{
+  "verdict": {
+    "cause": "environment",
+    "knownBug": null,
+    "confidence": "high",
+    "summary": "The test failed because Playwright cannot launch the browser; the required browser executable is missing in the environment.",
+    "quotes": [
+      "Error: browserType.launch: Executable doesn't exist at /tmp/no-browsers/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell"
+    ],
+    "nextStep": "Run npx playwright install in the test environment to install the required browser binaries.",
+    "bugReport": null
+  },
+  "verified": true,
+  "steps": [
+    "submit_verdict"
+  ],
+  "modelCalls": 1,
+  "inputTokens": 2363,
+  "outputTokens": 215,
+  "seconds": 8
+}

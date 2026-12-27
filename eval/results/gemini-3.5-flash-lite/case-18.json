@@ -1,0 +1,26 @@
+{
+  "verdict": {
+    "cause": "product_bug",
+    "knownBug": "BUG-32",
+    "confidence": "high",
+    "summary": "The test failed because the shop shows an error toast (\"Oeps, something went wrong.\") when adding a product to the cart instead of the expected success message (\"Product added to shopping cart.\"), which is tracked as BUG-32.",
+    "quotes": [
+      "Product added to shopping cart.",
+      "Oeps, something went wrong."
+    ],
+    "nextStep": "Fix BUG-32 in the shop so that adding a product shows the correct success toast message.",
+    "bugReport": null
+  },
+  "verified": true,
+  "steps": [
+    "read_source: tests/ui/cart.spec.ts, 30, 1",
+    "read_source: 40, 1, src/pages/product-page.ts",
+    "search_known_bugs: toast",
+    "search_known_bugs: shopping cart",
+    "submit_verdict"
+  ],
+  "modelCalls": 5,
+  "inputTokens": 15907,
+  "outputTokens": 315,
+  "seconds": 48
+}

@@ -1,0 +1,23 @@
+{
+  "verdict": {
+    "cause": "test_bug",
+    "knownBug": null,
+    "confidence": "high",
+    "summary": "The test expects the validation error message to be 'Message must be at least 50 characters', but according to the shop rules and actual behavior, the correct error message is 'Message must be minimal 50 characters'. Thus, the test project needs to be updated.",
+    "quotes": [
+      "Message must be minimal 50 characters",
+      "- The message needs at least 50 characters. A shorter one shows \"Message must be minimal 50 characters\"."
+    ],
+    "nextStep": "Update the expected error message in tests/ui/contact.spec.ts to \"Message must be minimal 50 characters\" to match the shop's rule.",
+    "bugReport": null
+  },
+  "verified": true,
+  "steps": [
+    "submit_verdict (rejected)",
+    "submit_verdict"
+  ],
+  "modelCalls": 2,
+  "inputTokens": 4889,
+  "outputTokens": 496,
+  "seconds": 2125
+}

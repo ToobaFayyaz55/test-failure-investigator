@@ -1,0 +1,23 @@
+{
+  "verdict": {
+    "cause": "environment",
+    "knownBug": null,
+    "confidence": "high",
+    "summary": "The test failed because it attempted to make requests to `toolshop-api.internal`, which could not be resolved (ENOTFOUND), pointing to an environment or configuration issue where the hostname is unreachable or not mapped.",
+    "quotes": [
+      "apiRequestContext.fetch: getaddrinfo ENOTFOUND toolshop-api.internal",
+      "POST http://toolshop-api.internal/payment/check"
+    ],
+    "nextStep": "Ensure that the environment or configuration resolves toolshop-api.internal or updates API_URL appropriately.",
+    "bugReport": null
+  },
+  "verified": true,
+  "steps": [
+    "read_source: 1, 50, src/env.ts",
+    "submit_verdict"
+  ],
+  "modelCalls": 2,
+  "inputTokens": 5422,
+  "outputTokens": 219,
+  "seconds": 19
+}

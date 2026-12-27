@@ -1,0 +1,2 @@
+*.bat text eol=crlf
+eval/cases/*.json linguist-generated

@@ -1,0 +1,36 @@
+{
+  "verdict": {
+    "cause": "product_bug",
+    "knownBug": null,
+    "confidence": "high",
+    "summary": "The test validates payment methods including gift card, but the shop responds with a 500 Internal Server Error when checking payment by gift-card, indicating a backend issue handling gift-card validation.",
+    "quotes": [
+      "Error: expect(received).toBe(expected) // Object.is equality\n\nExpected: 200\nReceived: 500"
+    ],
+    "nextStep": "Fix the gift-card payment validation handler in the backend to avoid the 500 error.",
+    "bugReport": {
+      "title": "payment by gift-card returns 500",
+      "steps": [
+        "Run tests/api/orders.api.spec.ts",
+        "Observe gift-card payment check returns 500 instead of 200"
+      ],
+      "expected": "Payment check by gift-card returns status 200.",
+      "actual": "Payment check by gift-card returns status 500."
+    }
+  },
+  "verified": true,
+  "steps": [
+    "read_source: 1, 40, tests/api/orders.api.spec.ts",
+    "read_source: 40, src/data/payments.ts, 1",
+    "search_known_bugs: gift card 500",
+    "search_known_bugs: gift-card",
+    "search_known_bugs: gift",
+    "search_known_bugs: payment",
+    "search_known_bugs: 500",
+    "submit_verdict"
+  ],
+  "modelCalls": 8,
+  "inputTokens": 27872,
+  "outputTokens": 404,
+  "seconds": 84
+}

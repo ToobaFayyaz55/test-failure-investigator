@@ -1,0 +1,40 @@
+{
+  "verdict": {
+    "cause": "product_bug",
+    "knownBug": null,
+    "confidence": "high",
+    "summary": "The shop incorrectly treats a message of 50 characters as invalid, displaying \"Message must be minimal 50 characters\" even though the rule specifies \"at least 50 characters\". This causes the test expecting the confirmation message to fail.",
+    "quotes": [
+      "Message must be minimal 50 characters",
+      "The message needs at least 50 characters. A shorter one shows \"Message must be minimal 50 characters\"."
+    ],
+    "nextStep": "Fix the boundary condition logic for the contact message length validation in the shop application so that 50 characters are accepted.",
+    "bugReport": {
+      "title": "Contact form rejects messages of exactly 50 characters",
+      "steps": [
+        "Go to /contact",
+        "Fill in First name, Last name, Email, Subject, and a message of exactly 50 characters",
+        "Click Send",
+        "Observe the validation error \"Message must be minimal 50 characters\" is shown incorrectly",
+        "Observe that the confirmation message is not shown"
+      ],
+      "expected": "A message of 50 characters should be accepted and show the confirmation \"Thanks for your message! We will contact you shortly.\"",
+      "actual": "When filling the contact form with a message of exactly 50 characters ('x'.repeat(50)), the form validation incorrectly displays the error message \"Message must be minimal 50 characters\" and does not submit the message, preventing the confirmation banner from showing."
+    }
+  },
+  "verified": true,
+  "steps": [
+    "read_source: tests/ui/contact.spec.ts, 1, 50",
+    "read_source: src/pages/contact-page.ts, 1, 60",
+    "read_request: 1",
+    "read_page",
+    "search_known_bugs: contact message 50 characters",
+    "search_shop_rules: contact message length",
+    "search_known_bugs: minimal 50 characters",
+    "submit_verdict"
+  ],
+  "modelCalls": 8,
+  "inputTokens": 29977,
+  "outputTokens": 499,
+  "seconds": 72
+}

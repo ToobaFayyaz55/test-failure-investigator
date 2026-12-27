@@ -1,0 +1,25 @@
+{
+  "verdict": {
+    "cause": "product_bug",
+    "knownBug": "BUG-08",
+    "confidence": "high",
+    "summary": "The shop fails to lock user accounts after 3 incorrect password attempts (matching known bug BUG-08), allowing a successful login with status 200 on the 4th attempt instead of returning status 423.",
+    "quotes": [
+      "- After 3 wrong passwords the account is locked. Even the right password is then refused (API: 423, \"Account locked\").",
+      "BUG-08: Accounts are never locked after failed sign ins"
+    ],
+    "nextStep": "Fix the shop implementation so that user accounts are locked after 3 failed login attempts.",
+    "bugReport": null
+  },
+  "verified": true,
+  "steps": [
+    "search_shop_rules: locked",
+    "search_known_bugs: locked",
+    "read_source: 40, tests/api/customers.api.spec.ts, 1",
+    "submit_verdict"
+  ],
+  "modelCalls": 4,
+  "inputTokens": 10807,
+  "outputTokens": 348,
+  "seconds": 38
+}

@@ -1,0 +1,37 @@
+{
+  "verdict": {
+    "cause": "product_bug",
+    "knownBug": null,
+    "confidence": "high",
+    "summary": "The shop's backend incorrectly returned 401 Unauthorized for `GET /users/me` right after login, causing the subsequent request to add a product to favourites to also fail with 401 Unauthorized and display the visitor error message instead of success.",
+    "quotes": [
+      "GET http://localhost:8091/users/me -> 401 (139 ms)",
+      "POST http://localhost:8091/favorites -> 401 (49 ms)"
+    ],
+    "nextStep": "Fix the backend authentication handling for /users/me so that it correctly recognizes signed-in users.",
+    "bugReport": {
+      "title": "GET /users/me returns 401 for signed-in user",
+      "steps": [
+        "1. Sign in a user via POST /users/login\n2. Request GET /users/me",
+        "Title: GET /users/me returns 401 for signed-in user"
+      ],
+      "expected": "GET /users/me should return 200 OK with the user details for a signed-in user.",
+      "actual": "GET /users/me returned 401 Unauthorized for a signed-in user, causing the subsequent POST /favorites request to also fail with 401 Unauthorized."
+    }
+  },
+  "verified": true,
+  "steps": [
+    "read_request: 10",
+    "read_request: 6",
+    "read_request: 7",
+    "search_known_bugs: favorites 401 unauthorized signed in",
+    "search_known_bugs: users/me 401",
+    "search_known_bugs: favorites",
+    "submit_verdict (rejected)",
+    "submit_verdict"
+  ],
+  "modelCalls": 8,
+  "inputTokens": 24676,
+  "outputTokens": 675,
+  "seconds": 72
+}

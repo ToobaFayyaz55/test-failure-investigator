@@ -1,0 +1,296 @@
+{
+  "case-01": {
+    "cause": "test_bug",
+    "knownBug": null,
+    "split": "dev",
+    "fault": "T12"
+  },
+  "case-02": {
+    "cause": "product_bug",
+    "knownBug": null,
+    "split": "test",
+    "fault": "P20"
+  },
+  "case-03": {
+    "cause": "test_bug",
+    "knownBug": null,
+    "split": "dev",
+    "fault": "T02"
+  },
+  "case-04": {
+    "cause": "product_bug",
+    "knownBug": "BUG-16",
+    "split": "test",
+    "fault": "P10"
+  },
+  "case-05": {
+    "cause": "test_bug",
+    "knownBug": null,
+    "split": "test",
+    "fault": "T04"
+  },
+  "case-06": {
+    "cause": "product_bug",
+    "knownBug": null,
+    "split": "test",
+    "fault": "P12"
+  },
+  "case-07": {
+    "cause": "test_bug",
+    "knownBug": null,
+    "split": "test",
+    "fault": "T06"
+  },
+  "case-08": {
+    "cause": "product_bug",
+    "knownBug": null,
+    "split": "dev",
+    "fault": "P14"
+  },
+  "case-09": {
+    "cause": "test_bug",
+    "knownBug": null,
+    "split": "test",
+    "fault": "T08"
+  },
+  "case-10": {
+    "cause": "product_bug",
+    "knownBug": null,
+    "split": "test",
+    "fault": "P16"
+  },
+  "case-11": {
+    "cause": "product_bug",
+    "knownBug": null,
+    "split": "test",
+    "fault": "P18"
+  },
+  "case-12": {
+    "cause": "environment",
+    "knownBug": null,
+    "split": "test",
+    "fault": "E11"
+  },
+  "case-13": {
+    "cause": "product_bug",
+    "knownBug": "BUG-08",
+    "split": "test",
+    "fault": "P02"
+  },
+  "case-14": {
+    "cause": "product_bug",
+    "knownBug": "BUG-03",
+    "split": "dev",
+    "fault": "P04"
+  },
+  "case-15": {
+    "cause": "product_bug",
+    "knownBug": "BUG-11",
+    "split": "test",
+    "fault": "P06"
+  },
+  "case-16": {
+    "cause": "product_bug",
+    "knownBug": "BUG-26",
+    "split": "test",
+    "fault": "P08"
+  },
+  "case-17": {
+    "cause": "environment",
+    "knownBug": null,
+    "split": "dev",
+    "fault": "E01"
+  },
+  "case-18": {
+    "cause": "unclear",
+    "knownBug": null,
+    "split": "test",
+    "fault": "U02"
+  },
+  "case-19": {
+    "cause": "unclear",
+    "knownBug": null,
+    "split": "test",
+    "fault": "U04"
+  },
+  "case-20": {
+    "cause": "environment",
+    "knownBug": null,
+    "split": "test",
+    "fault": "E05"
+  },
+  "case-21": {
+    "cause": "environment",
+    "knownBug": null,
+    "split": "test",
+    "fault": "E07"
+  },
+  "case-22": {
+    "cause": "environment",
+    "knownBug": null,
+    "split": "test",
+    "fault": "E09"
+  },
+  "case-23": {
+    "cause": "test_bug",
+    "knownBug": null,
+    "split": "test",
+    "fault": "T11"
+  },
+  "case-24": {
+    "cause": "test_bug",
+    "knownBug": null,
+    "split": "test",
+    "fault": "T13"
+  },
+  "case-25": {
+    "cause": "test_bug",
+    "knownBug": null,
+    "split": "dev",
+    "fault": "T01"
+  },
+  "case-26": {
+    "cause": "test_bug",
+    "knownBug": null,
+    "split": "test",
+    "fault": "T03"
+  },
+  "case-27": {
+    "cause": "product_bug",
+    "knownBug": null,
+    "split": "dev",
+    "fault": "P11"
+  },
+  "case-28": {
+    "cause": "test_bug",
+    "knownBug": null,
+    "split": "dev",
+    "fault": "T05"
+  },
+  "case-29": {
+    "cause": "product_bug",
+    "knownBug": null,
+    "split": "test",
+    "fault": "P13"
+  },
+  "case-30": {
+    "cause": "test_bug",
+    "knownBug": null,
+    "split": "test",
+    "fault": "T07"
+  },
+  "case-31": {
+    "cause": "product_bug",
+    "knownBug": null,
+    "split": "test",
+    "fault": "P15"
+  },
+  "case-32": {
+    "cause": "test_bug",
+    "knownBug": null,
+    "split": "test",
+    "fault": "T09"
+  },
+  "case-33": {
+    "cause": "product_bug",
+    "knownBug": null,
+    "split": "test",
+    "fault": "P17"
+  },
+  "case-34": {
+    "cause": "environment",
+    "knownBug": null,
+    "split": "dev",
+    "fault": "E10"
+  },
+  "case-35": {
+    "cause": "product_bug",
+    "knownBug": "BUG-15",
+    "split": "dev",
+    "fault": "P01"
+  },
+  "case-36": {
+    "cause": "product_bug",
+    "knownBug": null,
+    "split": "test",
+    "fault": "P19"
+  },
+  "case-37": {
+    "cause": "environment",
+    "knownBug": null,
+    "split": "test",
+    "fault": "E12"
+  },
+  "case-38": {
+    "cause": "product_bug",
+    "knownBug": "BUG-09",
+    "split": "test",
+    "fault": "P03"
+  },
+  "case-39": {
+    "cause": "product_bug",
+    "knownBug": "BUG-05",
+    "split": "test",
+    "fault": "P05"
+  },
+  "case-40": {
+    "cause": "product_bug",
+    "knownBug": "BUG-22",
+    "split": "test",
+    "fault": "P07"
+  },
+  "case-41": {
+    "cause": "unclear",
+    "knownBug": null,
+    "split": "dev",
+    "fault": "U01"
+  },
+  "case-42": {
+    "cause": "product_bug",
+    "knownBug": "BUG-32",
+    "split": "dev",
+    "fault": "P09"
+  },
+  "case-43": {
+    "cause": "environment",
+    "knownBug": null,
+    "split": "test",
+    "fault": "E02"
+  },
+  "case-44": {
+    "cause": "unclear",
+    "knownBug": null,
+    "split": "test",
+    "fault": "U03"
+  },
+  "case-45": {
+    "cause": "environment",
+    "knownBug": null,
+    "split": "test",
+    "fault": "E04"
+  },
+  "case-46": {
+    "cause": "unclear",
+    "knownBug": null,
+    "split": "dev",
+    "fault": "U05"
+  },
+  "case-47": {
+    "cause": "environment",
+    "knownBug": null,
+    "split": "test",
+    "fault": "E06"
+  },
+  "case-48": {
+    "cause": "environment",
+    "knownBug": null,
+    "split": "test",
+    "fault": "E08"
+  },
+  "case-49": {
+    "cause": "test_bug",
+    "knownBug": null,
+    "split": "test",
+    "fault": "T10"
+  }
+}

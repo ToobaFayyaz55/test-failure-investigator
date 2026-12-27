@@ -1,0 +1,37 @@
+{
+  "verdict": {
+    "cause": "product_bug",
+    "knownBug": null,
+    "confidence": "high",
+    "summary": "The shop violates its rule that an out-of-stock product cannot be bought by leaving the Add to cart button enabled.",
+    "quotes": [
+      "A product that is out of stock shows \"Out of stock\" and cannot be added to the cart.",
+      "Expected: disabled\nReceived: enabled"
+    ],
+    "nextStep": "Fix the shop code so that out of stock products disable the add to cart button.",
+    "bugReport": {
+      "title": "Add to cart button enabled for out of stock product",
+      "steps": [
+        "Open an out of stock product page",
+        "Check Add to cart button"
+      ],
+      "expected": "The Add to cart button is disabled for an out of stock product",
+      "actual": "The Add to cart button is enabled for an out of stock product"
+    }
+  },
+  "verified": true,
+  "steps": [
+    "read_request: 12",
+    "search_known_bugs: out of stock product add to cart enabled",
+    "read_page",
+    "read_source: 75, 60, tests/ui/catalog.spec.ts",
+    "search_known_bugs: out of stock",
+    "submit_verdict (rejected)",
+    "submit_verdict (rejected)",
+    "submit_verdict"
+  ],
+  "modelCalls": 8,
+  "inputTokens": 29721,
+  "outputTokens": 764,
+  "seconds": 66
+}

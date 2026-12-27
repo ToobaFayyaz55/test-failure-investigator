@@ -1,0 +1,37 @@
+{
+  "verdict": {
+    "cause": "product_bug",
+    "knownBug": null,
+    "confidence": "high",
+    "summary": "The search feature returns products that do not contain the search term in their name, which violates the rule that search shows only products whose name contains the search term.",
+    "quotes": [
+      "Search shows products whose name contains the search term."
+    ],
+    "nextStep": "Fix the search endpoint on the API to only return matching products.",
+    "bugReport": {
+      "title": "Search returns non-matching products",
+      "steps": [
+        "Open the product catalogue.",
+        "Type 'hammer' in the search box and submit.",
+        "Observe the first product is 'combination pliers'."
+      ],
+      "expected": "Search shows products whose name contains the search term.",
+      "actual": "Searching for 'hammer' returns products like 'combination pliers' which do not contain 'hammer' in their name."
+    }
+  },
+  "verified": true,
+  "steps": [
+    "read_source: tests/ui/catalog.spec.ts, 30, 1",
+    "read_source: 60, src/pages/catalog-page.ts, 1",
+    "read_page",
+    "search_known_bugs: search shows only matching products",
+    "submit_verdict (rejected)",
+    "submit_verdict (rejected)",
+    "submit_verdict (rejected)",
+    "submit_verdict"
+  ],
+  "modelCalls": 8,
+  "inputTokens": 55138,
+  "outputTokens": 1007,
+  "seconds": 62
+}

@@ -1,0 +1,26 @@
+{
+  "verdict": {
+    "cause": "product_bug",
+    "knownBug": "BUG-09",
+    "confidence": "high",
+    "summary": "The shop violates its rule that a customer profile never contains the password or its hash, returning the password hash in the /users/me response (BUG-09).",
+    "quotes": [
+      "- A profile never contains the password or its hash.",
+      "\"password\":\"[removed]\""
+    ],
+    "nextStep": "Fix the API so that it does not return the password hash in the user profile response.",
+    "bugReport": null
+  },
+  "verified": true,
+  "steps": [
+    "read_request: 4",
+    "read_source: 30, tests/api/customers.api.spec.ts, 1",
+    "search_known_bugs: password",
+    "search_known_bugs: profile never contains the password",
+    "submit_verdict"
+  ],
+  "modelCalls": 5,
+  "inputTokens": 13514,
+  "outputTokens": 294,
+  "seconds": 48
+}

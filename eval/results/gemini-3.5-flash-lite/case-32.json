@@ -1,0 +1,22 @@
+{
+  "verdict": {
+    "cause": "test_bug",
+    "knownBug": null,
+    "confidence": "high",
+    "summary": "The test helper `productPage.addToCart` uses the locator `getByRole('button', { name: 'Add' })`, which matches both the \"Add to cart\" and \"Add to favorites\" buttons since both contain the text \"Add\". This causes a strict mode violation in Playwright. Changing the locator to use the data-test attribute (`getByTestId('add-to-cart')`) will fix the test project.",
+    "quotes": [
+      "Error: locator.click: Error: strict mode violation: getByRole('button', { name: 'Add' }) resolved to 2 elements:\n    1) <button id=\"btn-add-to-cart\" data-test=\"add-to-cart\" class=\"btn-success btn\" _ngcontent-ng-c2605822289=\"\">…</button> aka getByTestId('add-to-cart')\n    2) <button class=\"btn btn-warning\" id=\"btn-add-to-favorites\" _ngcontent-ng-c2605822289=\"\" data-test=\"add-to-favorites\">…</button> aka getByTestId('add-to-favorites')"
+    ],
+    "nextStep": "Update productPage.addToCart in src/pages/product-page.ts to use getByTestId('add-to-cart') instead of getByRole('button', { name: 'Add' }).",
+    "bugReport": null
+  },
+  "verified": true,
+  "steps": [
+    "read_source: 50, src/pages/product-page.ts, 1",
+    "submit_verdict"
+  ],
+  "modelCalls": 2,
+  "inputTokens": 5976,
+  "outputTokens": 536,
+  "seconds": 11
+}
